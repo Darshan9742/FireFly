@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${title} ?: 'Incident System'">Incident System</title>
+</head>
+<body>
+
+<div>
+    <header>
+        <h1>Incident Management</h1>
+    </header>
+
+    <main th:fragment="content">
+        <!-- Page content will be inserted here -->
+    </main>
+
+    <footer>
+        <p>© 2026</p>
+    </footer>
+</div>
+
+</body>
+</html>
